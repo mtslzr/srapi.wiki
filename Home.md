@@ -1,1 +1,1 @@
-Welcome to the srapi wiki!
+Welcome to the wiki for SRAPI.
