@@ -2,6 +2,9 @@ _Last updated on May 27th, 2019_
 
 Current roadmap of planned features. Subject to change.
 
+## 0.2.2
+* Go modules for dependencies
+
 ## 0.3.0
 * Endpoints (Baseball only):
   * GetChampionships
