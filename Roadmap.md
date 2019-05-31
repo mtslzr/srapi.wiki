@@ -1,4 +1,4 @@
-_Last updated on May 28th, 2019_
+_Last updated on May 30th, 2019_
 
 Current roadmap of planned features. Subject to change.
 
