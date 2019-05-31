@@ -2,9 +2,6 @@ _Last updated on May 28th, 2019_
 
 Current roadmap of planned features. Subject to change.
 
-## 0.2.3
-* Clean up error checking/reporting
-
 ## 0.3.0
 * Endpoints (Baseball only):
   * GetChampionships
