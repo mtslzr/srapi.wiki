@@ -8,6 +8,7 @@ Current roadmap of planned features. Subject to change.
 * Filters for existing endpoints (Basebally only):
   * GetStandings (filter by year, league, division)
 * Add structs to improve data returned by API
+* Swap out Sqlite for JSON config file
 
 ## 0.4.0
 * Endpoints (Baseball only):
